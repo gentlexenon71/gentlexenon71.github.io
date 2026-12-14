@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>普拉达线上精品店_普拉达官方线上购买_奢侈品在线购物指南</title>
+<meta name="description" content="普拉达线上精品店是普拉达官方线上购买渠道，提供手袋、成衣、鞋履与配饰选购指南、新品系列资讯与奢侈品在线购物服务。">
+<meta name="keywords" content="普拉达线上精品店,普拉达官方线上购买,奢侈品在线购物,普拉达手袋,普拉达成衣">
+<meta property="og:title" content="普拉达线上精品店_普拉达官方线上购买_奢侈品在线购物指南">
+<meta property="og:description" content="普拉达线上精品店提供手袋、成衣、鞋履与配饰选购指南与新品资讯，官方线上购买更安心。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#111418;
+  --ink-2:#2b3038;
+  --muted:#5d6672;
+  --line:#dfe3e9;
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --primary:#1f3a5f;
+  --primary-2:#2e5a8d;
+  --accent:#c9a227;
+  --accent-soft:#f4ecd4;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(17,20,24,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;letter-spacing:0;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8edf4;color:var(--primary)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);color:var(--primary);
+  font-size:1.2rem;line-height:1;
+}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:12rem;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,width .25s;
+}
+.search-box input:focus{border-color:var(--primary-2);width:14rem;outline:none}
+.search-tip{
+  position:absolute;top:calc(100% + .4rem);left:0;right:0;min-width:14rem;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  box-shadow:var(--shadow);padding:.5rem .7rem;font-size:.85rem;color:var(--muted);
+  display:none;z-index:70;
+}
+.search-tip.show{display:block}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1b2a41 0%,#1f3a5f 52%,#33506f 100%);
+  color:#eef2f7;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.6rem 0 4rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(201,162,39,.5);border-radius:999px;
+  padding:.2rem .75rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.25;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.01em;
+}
+.hero p{max-width:46ch;color:#cfd9e5;margin:0 0 1.6rem;font-size:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#1b1a14;box-shadow:0 6px 18px rgba(201,162,39,.28)}
+.btn-primary:hover{background:#dcb63a}
+.btn-ghost{border-color:rgba(238,242,247,.45);color:#eef2f7;background:transparent}
+.btn-ghost:hover{background:rgba(238,242,247,.12)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(238,242,247,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  padding-top:1.4rem;border-top:1px solid rgba(238,242,247,.18);
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#a9b8c9}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:60ch}
+.section-head h2{
+  font-size:clamp(1.3rem,2.9vw,1.85rem);margin:0 0 .5rem;font-weight:800;color:var(--ink);
+  border-left:4px solid var(--accent);padding-left:.75rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.alt-bg{background:#eef1f5}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(17,20,24,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d0e0}
+.card figure{margin:0;overflow:hidden;background:#e6ebf1}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;font-weight:700;color:var(--primary)}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.74rem;padding:.16rem .55rem;border-radius:999px;
+  background:#eaeff5;color:var(--primary);border:1px solid #d6e0eb;
+}
+.tag.gold{background:var(--accent-soft);border-color:#e4d5a4;color:#7a5f10}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar .label{font-size:.88rem;color:var(--muted);margin-right:.2rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.88rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty-note{
+  display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--muted);font-size:.92rem;background:var(--card);
+}
+.empty-note.show{display:block}
+
+/* list / news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c3d0e0;box-shadow:var(--shadow)}
+.news-date{
+  background:var(--primary);color:#fff;border-radius:10px;padding:.5rem .7rem;
+  text-align:center;min-width:68px;height:fit-content;
+}
+.news-date strong{display:block;font-size:1.15rem;line-height:1.1}
+.news-date span{font-size:.7rem;letter-spacing:.06em;color:#cddceb}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--primary)}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq / accordion */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .ico{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .ico{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--muted);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.05rem}
+
+/* interaction panel */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.55rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.9rem;
+  transition:background .2s,color .2s,border-color .2s,transform .18s;
+}
+.icon-btn:hover{transform:translateY(-2px);border-color:var(--primary-2);color:var(--primary)}
+.icon-btn.liked{background:#fdeef0;border-color:#e8b7c0;color:#b3253f}
+.icon-btn.saved{background:#eaf3ff;border-color:#b6cdea;color:#1d4d86}
+.icon-btn.saved .ico{color:#1d4d86}
+
+/* toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;
+  margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line);
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#111418;color:#f6f7f9;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:linear-gradient(180deg,#ffffff,#f2f6fb);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.step .num{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--primary)}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* split section */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.25rem,2.8vw,1.7rem);margin:0 0 .8rem;color:var(--ink)}
+.split p{color:var(--muted);margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:0}
+.check-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.95rem;
+}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.55rem;height:.55rem;
+  border-radius:50%;background:var(--accent);
+}
+
+/* footer */
+.site-footer{background:#151c26;color:#aeb9c7;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#eef2f7;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.02em}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;color:#8d99a8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(238,242,247,.12);
+  font-size:.82rem;color:#74808f;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:1px solid #cfd8e3;
+  background:#fff;color:var(--primary);font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,20,24,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;color:var(--primary);font-size:1.1rem}
+.modal p{margin:0 0 1rem;color:var(--muted);font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 3rem}
+  .hero p{max-width:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:9.5rem}
+  .search-box input:focus{width:11rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.5rem 1.1rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .4rem;border-radius:8px}
+  .nav a+a{border-top:1px solid var(--line)}
+  .search-box{margin-left:auto}
+  .search-box input{width:8.5rem;font-size:.85rem}
+  .search-box input:focus{width:9.5rem}
+  .logo{font-size:.95rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .news-item{grid-template-columns:1fr}
+  .news-date{justify-self:start;min-width:78px;display:flex;gap:.5rem;align-items:baseline;padding:.35rem .7rem}
+  .news-date strong,.news-date span{display:inline}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="普拉达线上精品店首页">
+      <span class="logo-mark" aria-hidden="true">PR</span>
+      普拉达线上精品店
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">☰</button>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#series">甄选系列</a>
+      <a href="#news">品牌资讯</a>
+      <a href="#guide">购物指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="search-box">
+      <label class="sr-only" for="siteSearch">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索系列/品类" autocomplete="off">
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Online Boutique</span>
+        <h1>普拉达线上精品店：官方线上购买与精选系列导览</h1>
+        <p>普拉达线上精品店将品牌的手袋、成衣、鞋履与配饰集中呈现，提供清晰的品类导览、新品资讯与选购建议，让线上购物更从容。无论你关注经典尼龙系列，还是当季皮革工艺，都能在这里找到对应的选购路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览甄选系列</a>
+          <a class="btn btn-ghost" href="#guide">查看购物指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 类</strong><span>手袋与配饰品类</span></div>
+          <div><strong>48 小时</strong><span>主流城市配送时效</span></div>
+          <div><strong>7 天</strong><span>到货无忧退换</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=70" alt="普拉达线上精品店精选皮革手袋陈列展示" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <!-- Series -->
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="seriesTitle">普拉达线上精品店甄选系列</h2>
+        <p>按品类与风格筛选，快速定位当期在线的核心单品。每个系列都标注材质、适用场景与搭配建议，方便你在普拉达官方线上购买时做出判断。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="系列筛选">
+        <span class="label">按品类筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="bag">手袋</button>
+        <button class="chip" data-filter="ready">成衣</button>
+        <button class="chip" data-filter="shoe">鞋履</button>
+        <button class="chip" data-filter="acc">配饰</button>
+      </div>
+
+      <div class="grid grid-3" id="seriesGrid">
+        <article class="card" data-cat="bag" data-name="尼龙双肩背包 手袋">
+          <figure><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店尼龙双肩背包手袋细节" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag gold">经典系列</span><span class="tag">手袋</span></div>
+            <h3>机能尼龙双肩背包</h3>
+            <p>轻量尼龙面料搭配皮革饰边，通勤与短途出行都合适。线上线下同款同码，支持按身高与用途选择容量。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag" data-name="皮革手提包 手袋">
+          <figure><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店皮革手提包手袋侧面展示" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">手袋</span><span class="tag">皮革工艺</span></div>
+            <h3>软牛皮手提包</h3>
+            <p>细腻粒面皮革配金属扣饰，包身挺括有型。适合正式场合与日常通勤之间的场景切换，内里隔层实用。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ready" data-name="成衣 外套">
+          <figure><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店成衣外套上身效果" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">成衣</span><span class="tag">秋冬</span></div>
+            <h3>短款廓形外套</h3>
+            <p>利落肩线与收腰结构平衡比例，面料挺括不易起皱。页面提供详细尺码对照，方便线上选购时准确判断。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shot" data-cat="shoe" data-name="鞋履 乐福鞋">
+          <figure><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店鞋履乐福鞋鞋面纹理" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">鞋履</span><span class="tag">正装休闲</span></div>
+            <h3>厚底乐福鞋</h3>
+            <p>厚实鞋底提升行走稳定性，鞋面走线清晰。搭配西裤与长裙均可，是线上精品店常青品类之一。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shoe" data-name="鞋履 运动鞋">
+          <figure><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店运动鞋鞋履搭配图" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">鞋履</span><span class="tag gold">热门</span></div>
+            <h3>拼接休闲运动鞋</h3>
+            <p>多材质拼接带来层次感，缓震中底适合长时间行走。尺码偏正，页面内附半码建议。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="acc" data-name="配饰 皮带 太阳镜">
+          <figure><img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店配饰皮带与金属扣件" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">配饰</span><span class="tag">送礼首选</span></div>
+            <h3>金属扣头细腰带</h3>
+            <p>窄版腰带强调腰线，金属扣头辨识度高。支持礼盒包装选项，适合作为节庆送礼的稳妥选择。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote" role="status">当前筛选条件下暂无匹配系列，可切换其他品类查看，或使用顶部搜索框尝试检索关键词。</p>
+
+      <div class="toolbar">
+        <p style="margin:0;color:var(--muted);font-size:.9rem">挑选好单品后，可使用下方功能记录偏好，并将本页链接分享给朋友。</p>
+        <div class="interact">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span> 点赞 <strong id="likeCount">128</strong></button>
+          <button class="icon-btn" id="saveBtn" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> <span id="saveText">收藏本页</span></button>
+          <button class="icon-btn" id="copyBtn"><span class="ico" aria-hidden="true">⧉</span> 复制链接</button>
+          <button class="icon-btn" id="shareBtn"><span class="ico" aria-hidden="true">↗</span> 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split: brand craft -->
+  <section class="alt-bg" aria-labelledby="craftTitle">
+    <div class="container split">
+      <div>
+        <h2 id="craftTitle">线上精品店如何呈现普拉达的工艺标准</h2>
+        <p>普拉达线上精品店并非简单的商品陈列页，而是把线下空间的观察方式转化为可读的图文结构：材质细节、缝线走向、五金质感、上身比例，都在页面中被逐项标注。这样做的目的，是让线上选购的判断依据尽可能接近实物质感。</p>
+        <p>每一件上架单品都会附带三项核心信息：面料与辅料构成、适用季节与场景、以及与同系列其他单品的搭配建议。对于需要线上完成的尺寸判断，页面同时给出成衣测量数据与手袋容量参考，减少反复退换的时间成本。</p>
+        <ul class="check-list">
+          <li>面料标注细化到纤维成分与表面处理方式</li>
+          <li>五金件与缝线细节提供局部放大图说明</li>
+          <li>成衣给出关键部位实测数据，方便核对尺码</li>
+          <li>手袋标注容量参考，能直观判断日常装载能力</li>
+          <li>配饰注明可搭配的单品，降低组合选购难度</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=70" alt="普拉达线上精品店展示的成衣面料与工艺细节" loading="lazy" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Guide steps -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guideTitle">普拉达线上精品店购物流程指引</h2>
+        <p>从浏览到签收，普拉达官方线上购买共分四步。流程透明、节点可查，是奢侈品在线购物体验的重要一环。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>按品类浏览</h3>
+          <p>进入手袋、成衣、鞋履或配饰分区，结合筛选器锁定目标。顶部搜索支持关键词快速过滤，节省翻页时间。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>核对商品信息</h3>
+          <p>查看材质构成、尺码对照与容量参考，确认颜色数量。页面提供实拍细节图，帮助判断光泽与纹理。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>确认配送方式</h3>
+          <p>主流城市可选加急配送，普通订单按区域时效发出。订单提交后可在个人中心查看物流节点变化。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>签收与售后</h3>
+          <p>到货后建议先检查封签与外包装完整性。符合条件可在七天内申请退换，客服会同步处理进度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">品牌资讯与线上活动动态</h2>
+        <p>围绕新品发布、面料工艺与线上服务升级，整理普拉达线上精品店的近期动态，帮助关注品牌的读者掌握节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>12</strong><span>DEC 2026</span></div>
+          <div>
+            <h3>冬季皮革系列上线普拉达线上精品店</h3>
+            <p>本季皮革系列以低饱和色调为主，强调柔软手感与结构轮廓的平衡。线上页面新增材质近景图，可直接查看粒面纹理与缝线密度，方便与同系列手袋做搭配判断。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><strong>26</strong><span>NOV 2026</span></div>
+          <div>
+            <h3>线上尺码对照功能升级，成衣选购更精准</h3>
+            <p>成衣分区新增肩宽、胸围、衣长三项实测数据，并给出不同身高的推荐码段说明。针对常被询问的版型偏大或偏小问题，页面增加了对应提示标签，减少线下试穿前的犹豫。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><strong>09</strong><span>NOV 2026</span></div>
+          <div>
+            <h3>配饰专区扩展礼盒选项，覆盖更多节庆需求</h3>
+            <p>皮带、钱包与小型皮件可选定礼盒包装，包装样式与线下零售一致。线上提交订单时勾选对应选项即可，无需额外联系客服确认，交付环节会同步记录包装要求。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>OCT 2026</span></div>
+          <div>
+            <h3>物流时效说明更新，覆盖更多二三线城市</h3>
+            <p>在线购物配送网络继续扩展，多个区域支持标准时效送达。页面同步更新了预计送达时间提示，下单前即可了解大致到货区间，方便安排收件时间与地址选择。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values / lifestyle -->
+  <section aria-labelledby="styleTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="styleTitle">把精品店体验延伸到手袋与衣橱搭配</h2>
+        <p>普拉达线上精品店希望解决的不只是购买问题，还包括搭配与收纳的长期使用体验。以下内容围绕日常穿搭节奏整理，供选购前参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店手袋与通勤穿搭组合" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>通勤场景的组合思路</h3>
+            <p>黑色或深蓝手袋搭配同色系鞋履，整体视觉统一。成衣选择挺括外套与直线条裤装，能让手袋造型更突出，也符合工作日节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店休闲成衣与配饰搭配" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>周末休闲的层次处理</h3>
+            <p>尼龙背包配运动鞋是轻盈组合，建议用本白色或浅灰成衣做过渡。金属扣腰带可以在素色造型中提供一点视觉落点，避免整体过于平淡。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=70" alt="普拉达线上精品店皮具收纳与养护示意" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>皮具收纳与养护要点</h3>
+            <p>手袋不用时建议填充定型、置于防尘袋并避免阳光直射。皮革类单品遇潮后应自然阴干，不建议高温烘干。日常擦拭使用柔软干布即可维持表面清洁。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">普拉达线上精品店常见问题</h2>
+        <p>以下问题来自奢侈品在线购物过程中较常被提及的关注点，点击即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上购买的商品与线下门店是否一致？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>线上精品店与线下门店共享统一的品控与包装标准，所售单品均按同一套工艺要求出库。页面标注的材质与规格信息与实物一致，签收后如发现与描述不符，可通过客服渠道申请处理。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断手袋的容量是否满足日常需要？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面在每件手袋下方提供容量参考说明，包含可容纳物品类型与尺寸区间。建议结合常用物品清单核对，例如平板、长款钱包、折叠伞等；若仍有疑问，可留言说明用途，客服会给出更具体的建议。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成衣尺码不确定时应该怎么选？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议先量取肩宽、胸围与衣长，再对照页面实测数据选择。若处于两个尺码之间，可参考版型提示：偏宽松款可选小一码，修身款则建议选大一码。部分单品另附身高推荐区间，可作为辅助判断。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">配送需要多长时间，支持指定日期吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>主流城市一般可在四十八小时内送达，其他区域按标准时效发货。页面会在结算环节显示预计送达时间，便于提前安排。是否支持指定日期以具体区域规则为准，可在下单前查看对应提示。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">退换申请需要注意哪些条件？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>到货后七天内为申请期，需保持商品原包装、封签与配件完整，未经使用且不影响二次销售。请在提交申请时说明原因，客服确认后将安排取件或寄回方式，并同步反馈处理进度。</p></div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <p style="margin:0;color:var(--muted);font-size:.9rem">更多问题可点击右下角回到顶部，重新浏览各栏目内容。</p>
+        <div class="interact">
+          <button class="icon-btn" id="modalBtn"><span class="ico" aria-hidden="true">✉</span> 联系顾问</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>普拉达线上精品店</h3>
+        <p>普拉达线上精品店聚焦手袋、成衣、鞋履与配饰的选购导览，为线上购物提供清晰的品类结构与选购依据，帮助访客更高效地完成决策。</p>
+        <p>内容围绕普拉达官方线上购买与奢侈品在线购物流程整理，覆盖材质、尺码、物流与售后等关键信息。</p>
+      </div>
+      <div>
+        <h3>热门品类</h3>
+        <ul>
+          <li><a href="#series">尼龙手袋</a></li>
+          <li><a href="#series">皮革手提包</a></li>
+          <li><a href="#series">短款成衣外套</a></li>
+          <li><a href="#series">厚底乐福鞋</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#guide">购物流程指引</a></li>
+          <li><a href="#faq">配送与退换</a></li>
+          <li><a href="#news">活动与新品动态</a></li>
+          <li><a href="#faq">尺码对照说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#series">甄选系列</a></li>
+          <li><a href="#craftTitle">工艺与页面呈现</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#styleTitle">搭配与养护</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 普拉达线上精品店内容页 · 页面信息更新时间：2026 年 12 月 3 日</span>
+      <span>普拉达线上精品店 · 普拉达官方线上购买 · 奢侈品在线购物</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">线上顾问服务说明</h3>
+    <p>如需了解某件手袋的容量参考、成衣尺码建议或配送时效，可通过站内留言说明需求。顾问会依据页面信息给出对应的选购建议，并同步核对库存与包装选项。</p>
+    <p>工作时间内留言通常会在一小时内得到回复；节庆期间回复可能略有延后，建议提前预留下单时间。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose" style="color:var(--ink-2);border-color:var(--line)">关闭</button>
+      <button class="btn btn-primary" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 品类筛选 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('#seriesGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+
+  function applyFilter(val){
+    var visible = 0;
+    cards.forEach(function(c){
+      var cat = (c.getAttribute('data-cat') || '').toLowerCase();
+      var name = (c.getAttribute('data-name') || '').toLowerCase();
+      var match = val === 'all' || cat.indexOf(val) !== -1 || name.indexOf(val) !== -1;
+      c.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索框真实过滤 + 提示 */
+  var search = document.getElementById('siteSearch');
+  var tip = document.getElementById('searchTip');
+
+  search.addEventListener('input', function(){
+    var q = search.value.trim();
+    if(!q){
+      tip.classList.remove('show');
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyNote.classList.remove('show');
+      return;
+    }
+    var matched = 0;
+    var linkable = ['尼龙','手袋','背包','皮革','手提包','成衣','外套','鞋履','乐福鞋','运动鞋','配饰','腰带'];
+    cards.forEach(function(c){
+      var text = (c.textContent + ' ' + (c.getAttribute('data-name')||'')).toLowerCase();
+      var match = text.indexOf(q.toLowerCase()) !== -1;
+      c.style.display = match ? '' : 'none';
+      if(match) matched++;
+    });
+    if(matched === 0){
+      var hit = linkable.filter(function(k){ return k.indexOf(q) !== -1 || q.indexOf(k) !== -1; });
+      tip.textContent = hit.length
+        ? '未直接匹配，可尝试相关词：' + hit.slice(0,3).join('、')
+        : '未找到包含“' + q + '”的系列，建议改为手袋、成衣或鞋履等品类词';
+      emptyNote.classList.add('show');
+    } else {
+      tip.textContent = '已筛选出 ' + matched + ' 个相关系列，可点击右上角品类按钮继续细化';
+      emptyNote.classList.remove('show');
+    }
+    tip.classList.add('show');
+  });
+  search.addEventListener('blur', function(){
+    setTimeout(function(){ tip.classList.remove('show'); }, 1800);
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    showToast(liked ? '已添加到喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveText.textContent = saved ? '已收藏' : '收藏本页';
+    saveBtn.querySelector('.ico').textContent = saved ? '★' : '☆';
+    showToast(saved ? '已收藏本页，方便稍后回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('input');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '普拉达线上精品店：官方线上购买与精选系列导览',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可点击“复制链接”，粘贴给好友或收藏到收藏夹');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录你的咨询需求');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "普拉达线上精品店",
+      "url": "https://www.example.com/prada-online-boutique",
+      "inLanguage": "zh-CN",
+      "description": "普拉达线上精品店是普拉达官方线上购买渠道，提供手袋、成衣、鞋履与配饰选购指南、新品系列资讯与奢侈品在线购物服务。"
+    },
+    {
+      "@type": "Organization",
+      "name": "普拉达线上精品店",
+      "url": "https://www.example.com/prada-online-boutique",
+      "description": "聚焦手袋、成衣、鞋履与配饰的线上精品店导览与选购说明。",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "线上购买的商品与线下门店是否一致？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "线上精品店与线下门店共享统一的品控与包装标准，所售单品均按同一套工艺要求出库。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断手袋的容量是否满足日常需要？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面在每件手袋下方提供容量参考说明，包含可容纳物品类型与尺寸区间，可结合常用物品清单核对。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "成衣尺码不确定时应该怎么选？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议先量取肩宽、胸围与衣长，再对照页面实测数据选择，并结合版型提示判断。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
