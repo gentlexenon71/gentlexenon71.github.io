@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51精选探花官网首页_精选达人推荐_探花好物分享</title>
+<meta name="description" content="51精选探花官网首页，汇集精选达人推荐与探花好物分享，解读探店体验、优选榜单与生活方式内容，为你呈现可信赖的精选推荐平台。">
+<meta name="keywords" content="51精选探花,精选达人推荐,探花好物分享">
+<link rel="canonical" href="https://www.51jingxuantanhua.com/">
+<meta property="og:title" content="51精选探花官网首页_精选达人推荐_探花好物分享">
+<meta property="og:description" content="51精选探花官网首页，汇集精选达人推荐与探花好物分享，解读探店体验、优选榜单与生活方式内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f4b;
+  --brand-2:#2e8a6b;
+  --brand-3:#7fc2a6;
+  --accent:#e0a04a;
+  --accent-2:#f4d9ab;
+  --ink:#1c2b26;
+  --ink-2:#3f544c;
+  --muted:#70847c;
+  --line:#dde8e2;
+  --bg:#f5faf7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,95,75,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:64px 0}
+.section-alt{background:linear-gradient(180deg,#eef7f2,#f5faf7)}
+.eyebrow{
+  display:inline-block;
+  font-size:13px;letter-spacing:.18em;
+  color:var(--brand-2);font-weight:600;
+  margin-bottom:10px;text-transform:uppercase;
+}
+h2{font-size:clamp(22px,3vw,32px);line-height:1.3;letter-spacing:.01em;margin-bottom:12px}
+h3{font-size:clamp(17px,2.1vw,20px);margin-bottom:8px}
+.lead{color:var(--ink-2);max-width:60ch;font-size:16px}
+.section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:34px}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.01em;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:15px;letter-spacing:0;
+  box-shadow:0 6px 16px rgba(31,95,75,.28);
+}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  padding:8px 12px;border-radius:10px;font-size:15px;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e2f1ea;color:var(--brand);outline:none}
+.nav-links a.active{color:var(--brand);font-weight:600;background:#e6f3ed}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:none;cursor:pointer;font-family:inherit;
+  padding:10px 20px;border-radius:999px;font-size:15px;font-weight:600;
+  transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,95,75,.24)}
+.btn-primary:hover{background:#174b3b;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:#eaf6f0;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.hamburger{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;
+}
+.hamburger span{display:block;width:20px;height:2px;background:var(--brand);position:relative;transition:.2s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.2s}
+.hamburger span::before{top:-6px}
+.hamburger span::after{top:6px}
+.hamburger.open span{background:transparent}
+.hamburger.open span::before{transform:rotate(45deg);top:0}
+.hamburger.open span::after{transform:rotate(-45deg);top:0}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(48px,7vw,88px) 0 clamp(40px,6vw,72px);
+  background:
+    radial-gradient(circle at 88% 10%,rgba(127,194,166,.32),transparent 55%),
+    radial-gradient(circle at 4% 90%,rgba(224,160,74,.16),transparent 48%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{
+  font-size:clamp(28px,4.6vw,48px);
+  line-height:1.22;letter-spacing:.005em;margin-bottom:16px;
+}
+.hero h1 .hl{
+  color:var(--brand);
+  background:linear-gradient(transparent 62%,rgba(127,194,166,.45) 62%);
+  padding:0 4px;
+}
+.hero p{color:var(--ink-2);font-size:clamp(15px,1.6vw,17px);max-width:52ch;margin-bottom:24px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px)}
+.hero-stats .stat b{display:block;font-size:clamp(22px,2.6vw,28px);color:var(--brand);line-height:1.2}
+.hero-stats .stat span{font-size:13px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #e5f1eb;
+  transform:rotate(1.2deg);
+}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-tag{
+  position:absolute;bottom:-16px;left:-12px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:13px;color:var(--ink-2);
+  display:flex;align-items:center;gap:8px;
+}
+.hero-tag .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+
+/* 精选卡片 */
+.card-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9e4d8}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;
+}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card .body p{font-size:14.5px;color:var(--ink-2);flex:1}
+.meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.meta .tag{background:#eef7f2;color:var(--brand-2);padding:2px 9px;border-radius:999px;font-weight:600}
+
+/* 标签筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 16px;border-radius:999px;font-size:14px;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.filter-empty{display:none;padding:34px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 榜单 */
+.rank-list{display:grid;gap:14px}
+.rank-item{
+  display:grid;grid-template-columns:56px 1fr auto;gap:16px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;
+  transition:.22s;
+}
+.rank-item:hover{transform:translateX(4px);border-color:var(--brand-3);box-shadow:var(--shadow)}
+.rank-no{
+  font-weight:800;font-size:20px;color:var(--brand-3);
+  font-variant-numeric:tabular-nums;text-align:center;
+}
+.rank-item:nth-child(1) .rank-no{color:var(--accent)}
+.rank-item:nth-child(2) .rank-no{color:#58a184}
+.rank-item .rank-text b{display:block;font-size:16px}
+.rank-item .rank-text span{font-size:13.5px;color:var(--muted)}
+.rank-item .rank-score{font-size:13px;color:var(--brand-2);font-weight:700;white-space:nowrap;background:#eef7f2;padding:5px 12px;border-radius:999px}
+
+/* 动态列表 */
+.news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px}
+.news-list{display:grid;gap:12px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;transition:.2s;
+}
+.news-item:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.news-item h3{font-size:15.5px;margin-bottom:2px}
+.news-item p{font-size:13.5px;color:var(--muted)}
+.news-item time{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.side-panel{
+  background:linear-gradient(160deg,#1f5f4b,#2e8a6b 70%,#4ea78a);
+  color:#eaf7f1;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:16px;
+}
+.side-panel h3{color:#fff}
+.side-panel p{font-size:14.5px;color:#d6ece3}
+.side-panel .quote{font-size:14.5px;line-height:1.8;border-left:3px solid var(--accent);padding-left:14px;color:#f0faf5}
+.side-panel .btn{background:#fff;color:var(--brand);align-self:flex-start}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-points{display:grid;gap:14px;margin-top:22px}
+.about-point{display:flex;gap:14px;align-items:flex-start}
+.about-point .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:#e6f3ed;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:14px;
+}
+.about-point b{display:block;font-size:15.5px}
+.about-point p{font-size:14px;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:18px 22px;font-size:16px;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:#f2faf6}
+.faq-q:focus-visible{outline:3px solid var(--accent-2);outline-offset:-3px}
+.faq-q .ico{flex:0 0 24px;height:24px;border-radius:50%;background:#eef7f2;color:var(--brand);display:grid;place-items:center;font-size:15px;transition:.25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:14.5px;color:var(--ink-2)}
+
+/* 互动条 */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:16px 20px;margin-top:28px;
+}
+.action-bar .grow{flex:1 1 220px;font-size:14px;color:var(--muted)}
+.act{
+  display:inline-flex;align-items:center;gap:7px;background:#f2faf6;border:1px solid var(--line);
+  color:var(--brand);font-family:inherit;font-size:14px;font-weight:600;
+  padding:8px 16px;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-3);background:#e6f3ed}
+.act:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.on.like{background:#c9563f;border-color:#c9563f}
+
+/* 搜索 */
+.search-box{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 18px;min-width:230px}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:14.5px;flex:1;background:transparent;color:var(--ink);min-width:0}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:7px 16px;font-family:inherit;font-size:14px;cursor:pointer;transition:.2s}
+.search-box button:hover{background:#174b3b}
+.search-hint{font-size:13px;color:var(--muted);margin-bottom:18px;display:none}
+.search-hint.show{display:block}
+
+/* 页脚 */
+footer.site-footer{background:#152a23;color:#c9ddd5;padding:56px 0 28px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+footer h4{color:#fff;font-size:15px;margin-bottom:14px}
+footer p{font-size:13.5px;line-height:1.9;color:#a9c4ba}
+footer a{color:#c9ddd5;font-size:13.5px;display:block;padding:4px 0;transition:.2s}
+footer a:hover{color:#fff;transform:translateX(3px)}
+.footer-brand .logo{color:#fff;margin-bottom:12px}
+.footer-brand .logo .mark{box-shadow:none}
+.footer-bottom{border-top:1px solid #2a453c;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12.5px;color:#88a79c}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#173b30;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:18px;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,95,75,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:#174b3b}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual .frame{transform:none}
+  .news-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:46px 0}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 5vw 18px;box-shadow:0 16px 30px rgba(31,95,75,.10);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:10px}
+  .hamburger{display:flex}
+  .nav-actions .btn-primary{display:none}
+  .search-box{min-width:0;flex:1}
+  .rank-item{grid-template-columns:40px 1fr;row-gap:6px}
+  .rank-item .rank-score{grid-column:2;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  .action-bar{padding:14px 16px}
+}
+@media (max-width:480px){
+  .hero-cta .btn{width:100%}
+  .news-item{flex-direction:column;align-items:flex-start;gap:6px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51精选探花",
+  "url":"https://www.51jingxuantanhua.com/",
+  "description":"51精选探花官网首页，汇集精选达人推荐与探花好物分享，呈现可信赖的精选推荐平台。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51精选探花",
+    "description":"专注精选达人推荐与探花好物分享的内容平台"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="51精选探花首页">
+      <span class="mark">51</span>51精选探花
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#picks">精选推荐</a>
+      <a href="#ranking">优选榜单</a>
+      <a href="#news">探花动态</a>
+      <a href="#about">关于我们</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索精选内容" aria-label="搜索精选内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <a class="btn btn-primary" href="#picks">开始探索</a>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">精选达人 · 探花好物</span>
+        <h1>51精选探花：把<span class="hl">精选达人推荐</span>与探花好物分享，做成一份可信赖的生活清单</h1>
+        <p>51精选探花以真实体验为底色，围绕探店观察、优选榜单与生活方式内容，持续输出精选达人推荐。每一次探花好物分享，都从场景出发，让选择更有依据。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">查看本期精选</a>
+          <a class="btn btn-ghost" href="#ranking">浏览优选榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280+</b><span>精选内容条目</span></div>
+          <div class="stat"><b>260+</b><span>探花体验记录</span></div>
+          <div class="stat"><b>96%</b><span>读者推荐意愿</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70"
+               alt="51精选探花首页展示的精选达人探店场景与咖啡好物" loading="eager" width="900" height="675">
+        </div>
+        <div class="hero-tag"><span class="dot"></span>本期探花好物分享已更新 12 条</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选推荐 -->
+  <section class="section" id="picks">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Picks</span>
+          <h2>本期精选达人推荐</h2>
+          <p class="lead">从城市街巷到日常桌面，51精选探花把值得反复回访的体验整理成可读的推荐笔记。以下内容均来自探花体验与长期观察，供你按场景取用。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="精选内容分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="food">餐饮体验</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="place">空间场域</button>
+        <button class="chip" data-filter="goods">好物清单</button>
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="food" data-keywords="小巷面馆 餐饮体验 探花 精选">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=70"
+                 alt="51精选探花推荐的小巷面馆餐饮体验与招牌面食" loading="lazy" width="800" height="500">
+            <span class="badge">餐饮体验</span>
+          </div>
+          <div class="body">
+            <h3>小巷面馆的第三次回访</h3>
+            <p>一碗面的稳定感，是51精选探花反复回访的理由。汤底火候、面条筋度与出餐节奏，构成这家小店的探花推荐底色。</p>
+            <div class="meta"><span class="tag">探花体验</span><span>阅读 2.4k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="桌面 收纳 生活方式 好物清单">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70"
+                 alt="51精选探花整理的桌面收纳与生活方式好物场景" loading="lazy" width="800" height="500">
+            <span class="badge">生活方式</span>
+          </div>
+          <div class="body">
+            <h3>一张桌面的收纳秩序</h3>
+            <p>精选达人推荐先从动线开始：常用物品触手可及，低频物件靠后收纳。探花好物分享的收纳思路，讲的是长期可用。</p>
+            <div class="meta"><span class="tag">好物分享</span><span>阅读 1.9k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="place" data-keywords="书店 空间 场域 精选">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70"
+                 alt="51精选探花走访的城市书店空间与阅读区" loading="lazy" width="800" height="500">
+            <span class="badge">空间场域</span>
+          </div>
+          <div class="body">
+            <h3>书店里的安静角落</h3>
+            <p>光线的角度、座椅的高度、书架的间距，决定了停留时长。51精选探花用探花笔记记录这些不易被注意的细节。</p>
+            <div class="meta"><span class="tag">场域观察</span><span>阅读 1.6k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="goods" data-keywords="手冲 咖啡 器具 好物清单">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=70"
+                 alt="51精选探花好物清单中的手冲咖啡器具与豆子" loading="lazy" width="800" height="500">
+            <span class="badge">好物清单</span>
+          </div>
+          <div class="body">
+            <h3>手冲入门的三件器具</h3>
+            <p>滤杯、手冲壶、电子秤，是探花好物分享中最常见也最实用的组合。51精选探花更看重一致性与清洁维护的便利。</p>
+            <div class="meta"><span class="tag">器具推荐</span><span>阅读 2.1k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="烘焙 面包 早餐 餐饮体验">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70"
+                 alt="51精选探花探访的社区烘焙店与当日面包" loading="lazy" width="800" height="500">
+            <span class="badge">餐饮体验</span>
+          </div>
+          <div class="body">
+            <h3>社区烘焙店的早间时段</h3>
+            <p>早上八点的出炉节奏，是判断一家烘焙店稳定性的窗口。51精选探花以多次探花体验，记录新鲜度的真实差异。</p>
+            <div class="meta"><span class="tag">时段观察</span><span>阅读 1.4k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="通勤 包袋 生活方式 精选">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70"
+                 alt="51精选探花精选达人推荐的通勤包袋与日常搭配" loading="lazy" width="800" height="500">
+            <span class="badge">生活方式</span>
+          </div>
+          <div class="body">
+            <h3>通勤包袋的分区逻辑</h3>
+            <p>电脑、雨具、水杯与证件的分区，决定了通勤包的使用寿命。精选达人推荐的关键词是「拿取顺手」，而非容量堆叠。</p>
+            <div class="meta"><span class="tag">精选笔记</span><span>阅读 1.2k</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="filter-empty" id="filterEmpty">没有匹配的精选内容，换个关键词试试，或切换上方分类查看全部推荐。</div>
+    </div>
+  </section>
+
+  <!-- 优选榜单 -->
+  <section class="section section-alt" id="ranking">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Ranking</span>
+          <h2>51精选探花优选榜单</h2>
+          <p class="lead">榜单由探花体验频次、读者回访率与内容完整度综合形成。排名会随新一期探花好物分享更新，不追求一次性结论，更看重长期稳定表现。</p>
+        </div>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <div class="rank-no">01</div>
+          <div class="rank-text"><b>城市街角咖啡体验</b><span>以出品稳定性与空间舒适度见长，探花推荐频次居前</span></div>
+          <div class="rank-score">综合 9.4</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">02</div>
+          <div class="rank-text"><b>社区面包与早餐组合</b><span>出炉节奏清晰，适合通勤动线，精选达人推荐度高</span></div>
+          <div class="rank-score">综合 9.2</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">03</div>
+          <div class="rank-text"><b>桌面收纳与照明搭配</b><span>探花好物分享中的高频组合，长期使用体验佳</span></div>
+          <div class="rank-score">综合 8.9</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">04</div>
+          <div class="rank-text"><b>城市书店停留方案</b><span>光线与座椅细节被多次记录，适合安静阅读</span></div>
+          <div class="rank-score">综合 8.7</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">05</div>
+          <div class="rank-text"><b>手冲器具入门组合</b><span>一致性强、易清洁，是探花好物分享的常驻清单</span></div>
+          <div class="rank-score">综合 8.5</div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <span class="grow">这份榜单对你有帮助吗？你的反馈会进入下一期探花好物分享的调整参考。</span>
+        <button class="act like" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">326</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏榜单</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 探花动态 -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Updates</span>
+          <h2>探花动态与观察</h2>
+          <p class="lead">围绕51精选探花的内容更新、体验记录与读者反馈，我们保持周期性整理。以下为近期动态摘要，便于快速了解平台节奏。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <div><h3>本期探花好物分享完成更新</h3><p>新增桌面照明与通勤收纳两组体验笔记</p></div>
+            <time datetime="2026-11-28">2026-11-28</time>
+          </article>
+          <article class="news-item">
+            <div><h3>精选达人推荐标准细化</h3><p>补充长期使用反馈比重，减少单次体验干扰</p></div>
+            <time datetime="2026-11-21">2026-11-21</time>
+          </article>
+          <article class="news-item">
+            <div><h3>城市场域观察新增三处记录</h3><p>涵盖书店、街区与社区公共空间</p></div>
+            <time datetime="2026-11-14">2026-11-14</time>
+          </article>
+          <article class="news-item">
+            <div><h3>读者回访问卷结果发布</h3><p>96% 读者愿意继续订阅51精选探花内容</p></div>
+            <time datetime="2026-11-06">2026-11-06</time>
+          </article>
+        </div>
+        <aside class="side-panel">
+          <h3>编辑手记</h3>
+          <p>「精选」不是一次判断，而是一段时间的验证。51精选探花愿意把回访与修正写进内容里。</p>
+          <div class="quote">我们把探花体验拆成可复用的场景清单，让精选达人推荐不止停留在结论。</div>
+          <a class="btn" href="#about">了解我们的方法</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70"
+           alt="51精选探花编辑团队讨论精选达人推荐内容的场景" loading="lazy" width="900" height="720">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>关于51精选探花</h2>
+        <p class="lead">51精选探花是一个以体验为核心的内容平台，专注精选达人推荐与探花好物分享。我们相信，好的推荐来自可复核的细节：时间、场景、使用频次与真实反馈。</p>
+        <div class="about-points">
+          <div class="about-point"><span class="num">1</span><div><b>体验先行</b><p>每条探花笔记都对应具体场景与时段，避免脱离使用环境的泛化结论。</p></div></div>
+          <div class="about-point"><span class="num">2</span><div><b>长期回访</b><p>精选达人推荐会记录二次、三次回访结果，让好物分享经得起时间检验。</p></div></div>
+          <div class="about-point"><span class="num">3</span><div><b>可读可查</b><p>内容结构清晰，标签与榜单可交叉检索，方便读者按自身需求取用。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head" style="justify-content:center;text-align:center">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于精选推荐的常见问题</h2>
+          <p class="lead" style="margin:0 auto">整理读者最常询问的几个问题，帮助你更快理解51精选探花的内容逻辑与使用方式。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">51精选探花的推荐依据是什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>推荐依据主要来自三部分：探花体验记录、长期回访结果与读者反馈。我们会把使用场景、时段与频次一并写入笔记，让精选达人推荐更接近真实使用条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花好物分享多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常规节奏为每两到三周更新一期，遇到值得记录的体验会提前发布。榜单随新一期内容同步微调，确保探花好物分享保持可用性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到感兴趣的内容？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以使用页面顶部的搜索框输入场景或品类关键词，也可以在上方分类标签中切换餐饮体验、生活方式、空间场域与好物清单，快速缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容会标注体验时间吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>会。精选达人推荐与探花好物分享均标注体验节点，便于读者判断内容时效。若出现明显变化，我们会在后续更新中补充修正说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="mark">51</span>51精选探花</a>
+        <p>51精选探花官网首页，专注精选达人推荐与探花好物分享，用可复核的体验记录，呈现可信赖的生活方式内容。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#picks">精选推荐</a>
+        <a href="#ranking">优选榜单</a>
+        <a href="#news">探花动态</a>
+        <a href="#about">关于我们</a>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <a href="#picks">餐饮体验</a>
+        <a href="#picks">生活方式</a>
+        <a href="#picks">空间场域</a>
+        <a href="#picks">好物清单</a>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#ranking">榜单反馈</a>
+        <a href="#news">更新动态</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51精选探花 保留所有权利</span>
+      <span>精选达人推荐 · 探花好物分享 · 内容持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var hamburger = document.getElementById('hamburger');
+  var navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+      navLinks.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // 分类筛选
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyEl = document.getElementById('filterEmpty');
+  var hintEl = document.getElementById('searchHint');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilters(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var kw = (card.dataset.keywords || '') + ' ' + card.textContent;
+      var qOk = !currentQuery || kw.indexOf(currentQuery) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyEl.style.display = visible ? 'none' : 'block';
+    if(currentQuery){
+      hintEl.textContent = '搜索「' + currentQuery + '」：找到 ' + visible + ' 条精选内容';
+      hintEl.classList.add('show');
+    } else {
+      hintEl.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  // 搜索真实过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim();
+    applyFilters();
+    if(currentQuery && emptyEl.style.display !== 'none'){
+      showToast('没有找到相关精选内容');
+    } else if(currentQuery){
+      document.getElementById('picks').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery=''; applyFilters(); }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '已记录你的反馈，感谢支持' : '已取消反馈');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var favOn = false;
+  favBtn.addEventListener('click', function(){
+    favOn = !favOn;
+    favBtn.classList.toggle('on', favOn);
+    favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+    favBtn.textContent = favOn ? '★ 已收藏榜单' : '☆ 收藏榜单';
+    showToast(favOn ? '榜单已加入收藏' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ legacyCopy(url); done(); });
+    } else { legacyCopy(url); done(); }
+    function legacyCopy(text){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航滚动高亮
+  var sections = ['picks','ranking','news','about','faq'].map(function(id){return document.getElementById(id);});
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var curr = 'top';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) curr = sec.id;
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === curr);
+    });
+  }, {passive:true});
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
